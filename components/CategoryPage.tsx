@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/NavBar";
 
@@ -45,7 +46,7 @@ export default function CategoryPage({
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {cards.map((item) => (
               <article key={item.title} className="overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-                <img src={item.image} alt={item.title} className="h-40 w-full object-cover" />
+                <Image src={item.image} alt={item.title} width={900} height={600} className="h-40 w-full object-cover" />
                 <div className="p-4">
                   <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-rose-600">{item.tag}</p>
                   <h3 className="mt-2 text-xl font-bold text-slate-900">{item.title}</h3>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Navbar from "@/components/NavBar";
 import NewsCard from "@/components/NewsCard";
 import Footer from "@/components/Footer";
@@ -83,7 +84,7 @@ export default function Home() {
           <div className="grid gap-6 md:grid-cols-3">
             {trendingStories.map((item) => (
               <article key={item.title} className="group overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-                <img src={item.image} alt={item.title} className="h-40 w-full object-cover transition duration-500 group-hover:scale-105" />
+                <Image src={item.image} alt={item.title} width={900} height={600} className="h-40 w-full object-cover transition duration-500 group-hover:scale-105" />
                 <div className="p-4">
                   <p className="text-[10px] font-bold uppercase tracking-[0.25em] text-rose-600">{item.tag}</p>
                   <h3 className="mt-2 text-xl font-bold text-slate-900">{item.title}</h3>
@@ -125,7 +126,7 @@ export default function Home() {
           <div className="space-y-8">
             {latestFeed.map((item) => (
               <article key={item.title} className="flex flex-col gap-6 rounded-3xl border border-slate-100 p-4 shadow-sm lg:flex-row lg:p-5">
-                <img src={item.image} alt={item.title} className="h-48 w-full rounded-2xl object-cover lg:w-56" />
+                <Image src={item.image} alt={item.title} width={900} height={600} className="h-48 w-full rounded-2xl object-cover lg:w-56" />
                 <div className="flex-1">
                   <div className="flex items-center justify-between gap-4">
                     <span className="text-xs font-bold uppercase tracking-[0.25em] text-rose-600">{item.category}</span>
